@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Inventory Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Inventory Tracker</h1>
+
+<input id="name" placeholder="Item Name">
+
+<input id="quantity" type="number" placeholder="Quantity">
+
+<input id="price" type="number" placeholder="Price">
+
+<input id="threshold" type="number" placeholder="Low Stock Threshold">
+
+<button onclick="addItem()">Add Item</button>
+
+<br><br>
+
+<label>
+
+<input type="checkbox" id="lowstock" onchange="loadItems()">
+
+Show Low Stock Only
+
+</label>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Quantity</th>
+
+<th>Price</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="table">
+
+</tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
